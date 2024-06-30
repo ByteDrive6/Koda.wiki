@@ -1,7 +1,7 @@
 # 1. Iskanje podatkov
 ###  1. Iskanje podatkov za testne meritve:
 * Namen: priprava podatkov za nadaljno uporabo pri ažuriranju posnetkov
-* Zbirale smo zvočne posnetke gasilkse, policijske in reševalne sirene, kakor tudi različne šume ki so prisotni pri vožnji, iz javno dostopnih virov, te smo shranjevale v mapo na OneDrive, katere smo pol lahko si naložile in uporabljale za meritve
+* Zbirale smo zvočne posnetke gasilske, policijske in reševalne sirene, kakor tudi različne šume, ki so prisotni pri vožnji, iz javno dostopnih virov, te smo shranjevale v mapo na OneDrive, katere smo si lahko naložile in uporabljale za meritve
 
 ### 2. Iskanje podatkov za 2., 3. in 4. meritve
 * Namen: pridobiti čim več podatkov za obdelavo
@@ -12,21 +12,23 @@
 # 2. Meritve
 ### Testne meritve
 * Namen: iz pridobljenih podatkov ažuriramo različne posnetke, zadale smo si 10 različnih scenarijev:
-1. Normalni dan (sončno vreme, brez konkretnega vetra), normalni promet
-1. Normalni dan (sončno vreme, brez konkretnega vetra), gužva na cesti (hrup od drugih avtov, več tovornjakov, hupanje itd.)
-1. Normalni dan (sončno vreme, brez konkretnega vetra), se pelješ po neki samotni cesti
+1. Normalni dan (sončno vreme, brez vetra), normalni promet
+1. Normalni dan (sončno vreme, brez vetra), gužva na cesti (hrup drugih avtomobilov, tovornjakov, hupanje itd.)
+1. Normalni dan (sončno vreme, brez vetra), se pelješ po samotni cesti
 1. Deževni dan, normalni promet
-1. Deževni dan, gužva na cesti (hrup od drugih avtov, več tovornjakov, hupanje itd.)
-1. Deževni dan, se pelješ po neki samotni cesti
+1. Deževni dan, gužva na cesti (hrup drugih avtomobilov, tovornjakov, hupanje itd.)
+1. Deževni dan, se pelješ po samotni cesti
 1. Vožnja skozi tunel 
 1. Vožnja po avtocesti: normalna vožnja po avtocesti
 1. Vožnja po avtocesti: kadar je velika kolona, čakamo
 1. Čakanje v križišču in krožišču
+1. Vožnja po avtocesti: deževen dan
+1. Vožnja skozi mesto
 
 * Uporabile smo zvočne posnetke in jih združile v aplikaciji Audacity na podlagi podanih scenarijev
 
 ### 2., 3. in 4. meritve
-* V nadaljnih meritvah smo dodelale posnetke, uporabile različne posnetke siren in pripredile temvečje število na katerih se bo lahko nevronska mreža učila
+* V nadaljnih meritvah smo dodelale posnetke, uporabile različne posnetke siren in priredile čimvečje število na katerih se bo lahko nevronska mreža učila
 
 ***
 
@@ -37,19 +39,19 @@
 
 ### Zapis intervalov siren v zvočnih posnetkih
 * Namen: zapis intervalov siren za lažje učenje nevronske mreže
-* Za vsak posnetek posebaj smo pribeležile od kod do kod traja sirena
+* Za vsak posnetek posebej smo pribeležile od kdaj do kdaj traja sirena
 
 ### Pretvorba intervalov siren v binarno obliko
 * Namen: pretvorba podatkov za binarno klasifikacijo z nevronsko mrežo
-* Torej če v je v označenem intervalu siren, smo pretvorile v binarno obliko (prisotna ali ne)
-* To smo potrebovale za trening nevronske mreže
+* Če je v označenem intervalu siren, smo to pretvorile v binarno obliko (prisotna ali ne)
+* To smo uporabile za trening nevronske mreže
 
 ***
 
 # 4. Priprava sistema za prepoznavo in analiza podatkov
 ### Posvetovanje in načrtovanje kako graditi CNN
 * Namen: razviti načrt za gradnjo konvolucijske nevronske mreže za prepoznavo siren
-* Posvetovale smo se kako bi bil najboljši pristop za določitev arhitekture CNN
+* Posvetovale smo se kateri pristop bi bil najboljši za določitev arhitekture CNN
 
 ### Programiranje CNN
 * Namen: implementirati CNN model za prepoznavo zvočnih signalov
@@ -71,7 +73,7 @@
 
 ###  Povezava z aplikacijo Spin (lokacije in čas nastanka intervencij)
 * Namen: integracija s Spin-om za pridobitev gasilskih intervencij
-* Razvoj API povezave s Spin sistemom, od katerega smo pridobivale informacije o intervencijah v bližini in prikazale na grafičnem vmesniku
+* Razvoj API povezave s Spin sistemom, od katerega smo pridobivale informacije o intervencijah v bližini in jih prikazale na grafičnem vmesniku
 
 ###  Preverjanje strani sirene
 * Namen: določitev smeri, iz katere prihaja zvok sirene
