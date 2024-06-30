@@ -14,3 +14,7 @@ Načini uporabe našega sistema:
 * Normalno vozi avto in ko sistem zazna zvok gasilske sirene, se na grafičnem vmesniku prikaže obvestilo o gasilski sireni
 * Uporabnik je obveščen o prisotnosti gasilske sirene in smeri prihoda, kar mu omogoča pravočasno reagiranje, ter ima dostop do zemljevida, kjer so informacije o trenutnih gasilskih intervencijah
 
+### 4. Prepoznavanje smeri sirene
+* Uporabnik želi prepoznazi smer prihajajoče sirene
+* Normalno vozi, ko sistem zazna sireno bo mu na grafičnem vmesniku prikazal iz katere smeri prihaja
+* Uporabnik je obveščen o smeri prihoda sirene
