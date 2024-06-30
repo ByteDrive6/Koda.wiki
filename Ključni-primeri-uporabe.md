@@ -16,7 +16,7 @@ Načini uporabe našega sistema:
 
 ### 4. Prepoznavanje smeri sirene
 * Uporabnik želi prepoznazi smer prihajajoče sirene
-* Normalno vozi, ko sistem zazna sireno bo mu na grafičnem vmesniku prikazal iz katere smeri prihaja
+* Normalno vozi, ko sistem zazna sireno mu bo na grafičnem vmesniku prikazalo iz katere smeri prihaja
 * Uporabnik je obveščen o smeri prihoda sirene
 
 ### 5. Prikaz zemljevida intervencij 
