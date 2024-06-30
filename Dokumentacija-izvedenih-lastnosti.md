@@ -55,8 +55,11 @@
 * Namen: implementirati CNN model za prepoznavo zvočnih signalov
 * Razvijale smo CNN model z uporabo programskega jezika Python, katerega smo potem trenirale z meritvami za prepoznavo prisotnosti sirene
 
-1.  CNN - štiri- oz. pet-razredna
 1.  CNN - dvo-razredna
+* Namen: prepozanti ali je sirena prisotna
+
+1.  CNN - štiri- oz. pet-razredna
+* Namen: prepoznavati katera sirena je prisotna
 
 ### Testiranje CNN
 * Namen: testiranje natačnosti CNN pri prepoznavanju siren
