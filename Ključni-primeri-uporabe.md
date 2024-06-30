@@ -18,3 +18,8 @@ Načini uporabe našega sistema:
 * Uporabnik želi prepoznazi smer prihajajoče sirene
 * Normalno vozi, ko sistem zazna sireno bo mu na grafičnem vmesniku prikazal iz katere smeri prihaja
 * Uporabnik je obveščen o smeri prihoda sirene
+
+### 5. Prikaz zemljevida intervencij 
+* Uporabnik želi vedeti kakšne internvencije se dogajajo v okolici
+* Normalno vozi, ko sistem zazna gasilsko sireno mu to sporoči in prikaže na grafičnem vmesniku
+* Ob prikazu na grafičnem vmesniku je tudi razviden zemljevid, kjer vidimo intervencije v okolici
