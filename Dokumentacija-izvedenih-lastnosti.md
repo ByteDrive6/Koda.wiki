@@ -58,7 +58,7 @@
 1.  CNN - dvo-razredna
 * Namen: prepozanti ali je sirena prisotna
 
-1.  CNN - štiri- oz. pet-razredna
+2.  CNN - štiri- oz. pet-razredna
 * Namen: prepoznavati katera sirena je prisotna
 
 ### Testiranje CNN
