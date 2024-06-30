@@ -5,4 +5,4 @@ Za delovanje sistema je potebno, da bo avto imel 5 mikrofonov:
 * **Sprednji mikrofon:** nameščen na sprednji strani avtomobila.
 * **Zadnji mikrofon:** nameščen na zadnji strani avtomobila.
 
-Aplikacija za uporabo pa bo potrebno naložit v sistem, ki ga avto uporablja.
+Aplikacijo za uporabo pa bo potrebno naložit v sistem, ki ga avto uporablja.
