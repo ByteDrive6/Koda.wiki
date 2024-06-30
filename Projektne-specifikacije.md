@@ -1,4 +1,3 @@
-# Projektne specifiacije
 ###  1. Opredelitev namena študentskega projekta
 Namen študentskega projekta je razviti sistem za prepoznavo zvočne signalizacije, ki bo omogočal identifikacijo reševalnih, policijskih in gasilskih siren. Ta sistem bo uporabnikom pomagal pravočasno zaznati sireno, jim sporočil, za katero vrsto sirene gre, in omogočil pravočasno ukrepanje. Naši glavni uporabniki so vozniki avtomobilov, ki potrebujejo hitro in natančno obvestilo o prisotnosti nujnih vozil, da lahko varno in učinkovito reagirajo.
 
